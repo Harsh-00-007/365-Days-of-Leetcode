@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0066-plus-one) |
 | [0045-jump-game-ii](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0055-jump-game) |
+| [0477-total-hamming-distance](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0477-total-hamming-distance) |
 ## Hash Table
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0066-plus-one) |
 | [0089-gray-code](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0089-gray-code) |
 | [0899-orderly-queue](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0899-orderly-queue) |
+| [0477-total-hamming-distance](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0477-total-hamming-distance) |
 ## Recursion
 |  |
 | ------- |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0864-shortest-path-to-get-all-keys](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0756-pyramid-transition-matrix](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [0089-gray-code](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0089-gray-code) |
+| [0477-total-hamming-distance](https://github.com/Harsh-00-007/365-Days-of-Leetcode/tree/master/0477-total-hamming-distance) |
 ## Matrix
 |  |
 | ------- |
